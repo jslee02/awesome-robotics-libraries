@@ -4,8 +4,8 @@
   description: Collection of well-tuned MuJoCo models for research and development.
   _meta:
     id: 532854029
-    stars: 4174
-    last_commit: '2026-10-07'
+    stars: 4453
+    last_commit: '2026-11-27'
     language: Python
 - name: onshape-to-robot
   url: https://github.com/Rhoban/onshape-to-robot
@@ -13,8 +13,8 @@
   description: Converting OnShape assembly to robot definition (SDF or URDF) through OnShape API.
   _meta:
     id: 176774675
-    stars: 638
-    last_commit: '2026-08-26'
+    stars: 652
+    last_commit: '2026-11-27'
     license: MIT
     language: Python
 - name: phobos
@@ -22,7 +22,7 @@
   description: Add-on for Blender creating URDF and SMURF robot models.
   _meta:
     id: 22949566
-    stars: 908
+    stars: 916
     last_commit: '2026-07-14'
     license: BSD-3-Clause
     language: Python
@@ -36,6 +36,6 @@
   description: XML format for representing a robot model.
   _meta:
     id: 12067406
-    stars: 138
-    last_commit: '2026-10-06'
+    stars: 139
+    last_commit: '2026-10-22'
     language: C++
