@@ -42,6 +42,7 @@ _Communication middleware, robot software frameworks, runtime services such as l
 
 _Open robot platforms and hardware designs, and drivers or firmware for sensors and actuators._
 
+* 🟢 [OpenAMRobot](https://docs.openamrobot.ai/) - Open-source dual-arm mobile manipulator: mobile base, lift and two OpenArm 2.0 arms on ROS 2, with Gazebo, Isaac Sim and MuJoCo models and open hardware. [⭐ 221](https://github.com/openAMRobot/openamr-platform-sw)
 * 🟢 [iCub](http://www.icub.org/) - Open-source cognitive humanoid robotic platform for embodied cognition research. [⭐ 121](https://github.com/robotology/icub-main)
 
 <details>
