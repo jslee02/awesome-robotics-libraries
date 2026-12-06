@@ -415,6 +415,7 @@ _Related curated lists and collections._
 * 🟢 [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) - Curated list of AI courses, books, video lectures, and papers. [⭐ 16.7k](https://github.com/owainlewis/awesome-artificial-intelligence)
 * 🟡 [Awesome Robotics (Kiloreux)](https://github.com/Kiloreux/awesome-robotics) - Curated list of robotics resources (Kiloreux). [⭐ 7.2k](https://github.com/Kiloreux/awesome-robotics)
 * 🟢 [Robotics Coursework](https://github.com/mithi/robotics-coursework) - A list of robotics courses you can take online. [⭐ 5.3k](https://github.com/mithi/robotics-coursework)
+* 🟢 [Autonomous Vehicle Control Beginners Guide](https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/) - Python simulations and an open textbook of autonomous driving algorithms. [⭐ 2k](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
 * 🟡 [Awesome SLAM Datasets](https://github.com/youngguncho/awesome-slam-datasets) - Curated list of SLAM-related datasets. [⭐ 1.9k](https://github.com/youngguncho/awesome-slam-datasets)
 * 🟢 [Awesome Collision Detection](https://github.com/jslee02/awesome-collision-detection) - Curated list of collision detection libraries and resources. [⭐ 1k](https://github.com/jslee02/awesome-collision-detection)
 * 🟢 [Awesome Physical AI](https://github.com/keon/awesome-physical-ai) - Curated list of academic papers and resources on Physical AI. [⭐ 439](https://github.com/keon/awesome-physical-ai)

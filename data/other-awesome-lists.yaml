@@ -1,3 +1,13 @@
+- name: Autonomous Vehicle Control Beginners Guide
+  url: https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/
+  github: ShisatoYano/AutonomousVehicleControlBeginnersGuide
+  description: Python simulations and an open textbook of autonomous driving algorithms.
+  _meta:
+    id: 509475567
+    stars: 1975
+    last_commit: '2026-12-06'
+    license: MIT
+    language: Python
 - name: Awesome Artificial Intelligence
   url: https://github.com/owainlewis/awesome-artificial-intelligence
   github: owainlewis/awesome-artificial-intelligence
