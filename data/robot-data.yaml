@@ -30,6 +30,16 @@
     last_commit: '2026-10-12'
     license: Apache-2.0
     language: Rust
+- name: Rerun
+  url: https://rerun.io
+  github: rerun-io/rerun
+  description: SDK and viewer for logging, querying, and visualizing multimodal robotics data.
+  _meta:
+    id: 479289739
+    stars: 11971
+    last_commit: '2026-12-09'
+    license: Apache-2.0
+    language: Rust
 - name: Robot Gui
   url: https://robot.glumb.de/
   github: glumb/robot-gui
