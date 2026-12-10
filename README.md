@@ -393,6 +393,7 @@ _Robot foundation models (VLA), imitation and reinforcement learning libraries, 
 
 _Logging, storing, converting, and visualizing robot data, dataset tools, and teleoperation for data collection._
 
+* 🟢 [Rerun](https://rerun.io) - SDK and viewer for logging, querying, and visualizing multimodal robotics data. [⭐ 12k](https://github.com/rerun-io/rerun)
 * 🟢 Any4LeRobot - A collection of utilities and tools for LeRobot. [⭐ 1.2k](https://github.com/Tavish9/any4lerobot)
 * 🟢 [ReductStore](https://www.reduct.store) - High-performance, time-indexed object storage for robotics and industrial IoT. [⭐ 373](https://github.com/reductstore/reductstore)
 * 🟢 [LeRobot Episode Scoring Toolkit](https://github.com/RoboticsData/score_lerobot_episodes) - One-click tool to score, filter, and export higher-quality LeRobot datasets. [⭐ 77](https://github.com/RoboticsData/score_lerobot_episodes)
