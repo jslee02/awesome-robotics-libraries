@@ -50,6 +50,7 @@ _Open robot platforms and hardware designs, and drivers or firmware for sensors 
 * [Linorobot](https://linorobot.org/) - ROS compatible ground robots. [⭐ 1.1k](https://github.com/linorobot/linorobot) · last commit 2022
   * onine - Service Robot based on Linorobot and Braccio Arm. [⭐ 50](https://github.com/grassjelly/onine) · last commit 2018
 * [AutoRally](http://autorally.github.io/) - High-performance testbed for advanced perception and control research. [⭐ 791](https://github.com/autorally/autorally) · last commit 2021
+* [Joylink Robot](https://joylinkrobot.com/) - Industrial robotics, collaborative robot arms, and automation hardware integration resources.
 
 </details>
 
