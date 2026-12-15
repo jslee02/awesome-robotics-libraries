@@ -9,7 +9,7 @@
     license: BSD-3-Clause
     language: C++
 - name: CuiKSuite
-  url: http://www.iri.upc.edu/people/porta/Soft/CuikSuite2-Doc/html/
+  url: http://web.archive.org/web/20260124022830/https://www.iri.upc.edu/people/porta/Soft/CuikSuite2-Doc/html/
   description: Applications to solve position analysis and path planning problems.
 - name: cuRobo
   url: https://curobo.org
