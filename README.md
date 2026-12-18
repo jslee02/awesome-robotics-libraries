@@ -199,6 +199,7 @@ _Path planning, trajectory generation and time-parameterization, task and behavi
 * 🟢 [OpenRAVE](https://www.openrave.org/) - Open Robotics Automation Virtual Environment for planning and simulation. [⭐ 821](https://github.com/rdiankov/openrave)
 * 🟢 [Klampt](https://klampt.org/) - Robot planning, control, and simulation with visualization support. [⭐ 437](https://github.com/krishauser/Klampt)
 * 🟢 [The Kautham Project](https://sir.upc.es/projects/kautham/) - A robot simulation toolkit for motion planning. [⭐ 24](https://github.com/iocroblab/kautham)
+* 🟢 [Coded-Fleet](https://github.com/nazeeh111/Coded-Fleet) - Multi-robot assignment and timing decoder that separates robot delays, route effects, and corrupted timings, with simulations and Robotarium pose replay. [⭐](https://github.com/nazeeh111/Coded-Fleet)
 * [CuiKSuite](http://www.iri.upc.edu/people/porta/Soft/CuikSuite2-Doc/html/) - Applications to solve position analysis and path planning problems.
 * [HPP](https://humanoid-path-planner.github.io/hpp-doc/) - Path planning for kinematic chains in environments cluttered with obstacles.
 
