@@ -109,6 +109,15 @@
     last_commit: '2014-12-11'
     license: GPL-3.0
     language: C++
+- name: MOLA
+  url: https://docs.mola-slam.org/latest/
+  github: MOLAorg/mola
+  description: Modular C++ and ROS 2 framework for LiDAR odometry, SLAM, localization and geo-referencing.
+  _meta:
+    id: 156289428
+    stars: 1095
+    last_commit: '2026-12-19'
+    language: C++
 - name: mrpt
   url: https://www.mrpt.org/
   description: Mobile Robot Programming Toolkit for SLAM, navigation, and computer vision.
