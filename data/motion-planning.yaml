@@ -91,7 +91,7 @@
     last_commit: '2026-09-25'
     language: C++
 - name: OpenRAVE
-  url: https://www.openrave.org/
+  url: https://openrave.org/
   description: Open Robotics Automation Virtual Environment for planning and simulation.
   github: rdiankov/openrave
   license: LGPL-3.0
