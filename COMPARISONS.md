@@ -32,7 +32,7 @@ A companion to the main [Awesome Robotics Libraries](README.md) list, providing 
 | [ReactPhysics3d](https://www.reactphysics3d.com/) | ✅ | ❌ | ❌ | Sequential Impulses | ❌ | ❌ | C++ | Zlib |
 | [Simbody](https://simtk.org/home/simbody/) | ✅ | ❌ | ❌ | Hunt-Crossley, Hertz, Elastic Foundation, PGS | ⚠️ | ❌ | C++ | Apache-2.0 |
 | [SOFA](https://www.sofa-framework.org/) | ✅ | ✅ | ✅ | Penalty, LCP, Lagrange Multipliers, Augmented Lagrangian | ❌ | ✅ | C++ | LGPL-2.1 |
-| [Tiny Diff. Sim.](https://github.com/erwincoumans/tiny-differentiable-simulator) | ✅ | ❌ | ❌ | MLCP (PGS), smooth spring-damper | ✅ | ✅ | C++ | Apache-2.0 |
+| [Tiny Diff. Sim.](https://github.com/bulletphysics/tiny-differentiable-simulator) | ✅ | ❌ | ❌ | MLCP (PGS), smooth spring-damper | ✅ | ✅ | C++ | Apache-2.0 |
 
 **Legend**: ✅ Supported · ❌ Not supported · ⚠️ Partial/limited
 
